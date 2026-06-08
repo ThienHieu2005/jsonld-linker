@@ -1,0 +1,58 @@
+[
+    {
+        "researcher_id": "LOCAL-001",
+        "local_name": "Alan Turing",
+        "dbpedia_id": "http://dbpedia.org/resource/Alan_Turing",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-002",
+        "local_name": "Tim Berners-Lee",
+        "dbpedia_id": "http://dbpedia.org/resource/Tim_Berners-Lee",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-003",
+        "local_name": "Donald Knuth",
+        "dbpedia_id": "http://dbpedia.org/resource/Donald_Knuth",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-004",
+        "local_name": "Ada Lovelace",
+        "dbpedia_id": "http://dbpedia.org/resource/Ada_Lovelace",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-005",
+        "local_name": "Claude Shannon",
+        "dbpedia_id": "http://dbpedia.org/resource/Claude_Shannon",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-006",
+        "local_name": "Andrew Ng",
+        "dbpedia_id": "http://dbpedia.org/resource/Andrew_Ng",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-007",
+        "local_name": "Edsger W. Dijkstra",
+        "dbpedia_id": "http://dbpedia.org/resource/Edsger_W._Dijkstra",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-008",
+        "local_name": "Nguyen Ngoc Duy",
+        "dbpedia_id": null,
+        "score": 50.29,
+        "status": "unlinked"
+    }
+]

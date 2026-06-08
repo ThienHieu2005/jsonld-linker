@@ -1,0 +1,272 @@
+[
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Louis_Pasteur",
+        "name": "Louis Pasteur",
+        "affiliation": "Pasteur Institute",
+        "field": "Medicine",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Tim_Berners-Lee",
+        "name": "Tim Berners-Lee",
+        "affiliation": "MIT",
+        "field": "Computer Science",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Jonas_Salk",
+        "name": "Jonas Salk",
+        "affiliation": "University of Pittsburgh",
+        "field": "Medicine",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Ada_Lovelace",
+        "name": "Ada Lovelace",
+        "affiliation": "University of London",
+        "field": "Computer Science",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Adam_Smith",
+        "name": "Adam Smith",
+        "affiliation": "University of Glasgow",
+        "field": "Economics",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Alan_Turing",
+        "name": "Alan Turing",
+        "affiliation": "University of Manchester",
+        "field": "Computer Science",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Donald_Knuth",
+        "name": "Donald Knuth",
+        "affiliation": "Stanford University",
+        "field": "Computer Science",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Edsger_W._Dijkstra",
+        "name": "Edsger W. Dijkstra",
+        "affiliation": "Eindhoven University of Technology",
+        "field": "Computer Science",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/John_Maynard_Keynes",
+        "name": "John Maynard Keynes",
+        "affiliation": "University of Cambridge",
+        "field": "Economics",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Amartya_Sen",
+        "name": "Amartya Sen",
+        "affiliation": "Harvard University",
+        "field": "Economics",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Andrew_Ng",
+        "name": "Andrew Ng",
+        "affiliation": "Stanford University",
+        "field": "Artificial Intelligence",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Joseph_Stiglitz",
+        "name": "Joseph Stiglitz",
+        "affiliation": "Columbia University",
+        "field": "Economics",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Claude_Shannon",
+        "name": "Claude Shannon",
+        "affiliation": "Massachusetts Institute of Technology",
+        "field": "Information Theory",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Milton_Friedman",
+        "name": "Milton Friedman",
+        "affiliation": "University of Chicago",
+        "field": "Economics",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Alexander_Fleming",
+        "name": "Alexander Fleming",
+        "affiliation": "St Mary's Hospital",
+        "field": "Medicine",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Tu_Youyou",
+        "name": "Tu Youyou",
+        "affiliation": "China Academy of Chinese Medical Sciences",
+        "field": "Medicine",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Geoffrey_Hinton",
+        "name": "Geoffrey Hinton",
+        "affiliation": "University of Toronto",
+        "field": "Artificial Intelligence",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    },
+    {
+        "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "affiliation": "http://dbpedia.org/ontology/affiliation",
+            "field": "http://dbpedia.org/ontology/field",
+            "abstract": "http://dbpedia.org/ontology/abstract",
+            "source": "http://purl.org/dc/terms/source"
+        },
+        "@id": "http://dbpedia.org/resource/Yann_LeCun",
+        "name": "Yann LeCun",
+        "affiliation": "New York University",
+        "field": "Artificial Intelligence",
+        "abstract": "",
+        "source": "DBpedia SPARQL endpoint"
+    }
+]

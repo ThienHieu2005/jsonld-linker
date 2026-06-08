@@ -1,0 +1,164 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 750px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Alan Turing", "label": "Alan Turing", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Alan_Turing", "label": "Alan Turing", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Alan_Turing"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Tim Berners-Lee", "label": "Tim Berners-Lee", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Tim_Berners-Lee", "label": "Tim Berners-Lee", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Tim_Berners-Lee"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Donald Knuth", "label": "Donald Knuth", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Donald_Knuth", "label": "Donald Knuth", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Donald_Knuth"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Ada Lovelace", "label": "Ada Lovelace", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Ada_Lovelace", "label": "Ada Lovelace", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Ada_Lovelace"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Claude Shannon", "label": "Claude Shannon", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Claude_Shannon", "label": "Claude Shannon", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Claude_Shannon"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Andrew Ng", "label": "Andrew Ng", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Andrew_Ng", "label": "Andrew Ng", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Andrew_Ng"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Edsger W. Dijkstra", "label": "Edsger W. Dijkstra", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Edsger_W._Dijkstra", "label": "Edsger W. Dijkstra", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Edsger_W._Dijkstra"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Nguyen Ngoc Duy", "label": "Nguyen Ngoc Duy", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Adam Smith", "label": "Adam Smith", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Adam_Smith", "label": "Adam Smith", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Adam_Smith"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "John Maynard Keynes", "label": "John Maynard Keynes", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/John_Maynard_Keynes", "label": "John Maynard Keynes", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/John_Maynard_Keynes"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Milton Friedman", "label": "Milton Friedman", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Milton_Friedman", "label": "Milton Friedman", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Milton_Friedman"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Amartya Sen", "label": "Amartya Sen", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Amartya_Sen", "label": "Amartya Sen", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Amartya_Sen"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Joseph Stiglitz", "label": "Joseph Stiglitz", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Joseph_Stiglitz", "label": "Joseph Stiglitz", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Joseph_Stiglitz"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Tran Ngoc Tien", "label": "Tran Ngoc Tien", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Louis Pasteur", "label": "Louis Pasteur", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Louis_Pasteur", "label": "Louis Pasteur", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Louis_Pasteur"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Alexander Fleming", "label": "Alexander Fleming", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Alexander_Fleming", "label": "Alexander Fleming", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Alexander_Fleming"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Jonas Salk", "label": "Jonas Salk", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Jonas_Salk", "label": "Jonas Salk", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Jonas_Salk"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Tu Youyou", "label": "Tu Youyou", "shape": "dot", "size": 22, "title": "Local Researcher"}, {"color": "#1E90FF", "font": {"color": "#222222"}, "id": "http://dbpedia.org/resource/Tu_Youyou", "label": "Tu Youyou", "shape": "dot", "size": 24, "title": "http://dbpedia.org/resource/Tu_Youyou"}, {"color": "#FF8C00", "font": {"color": "#222222"}, "id": "Dinh Thien Hieu", "label": "Dinh Thien Hieu", "shape": "dot", "size": 22, "title": "Local Researcher"}]);
+                  edges = new vis.DataSet([{"from": "Alan Turing", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Alan_Turing"}, {"from": "Tim Berners-Lee", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Tim_Berners-Lee"}, {"from": "Donald Knuth", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Donald_Knuth"}, {"from": "Ada Lovelace", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Ada_Lovelace"}, {"from": "Claude Shannon", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Claude_Shannon"}, {"from": "Andrew Ng", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Andrew_Ng"}, {"from": "Edsger W. Dijkstra", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Edsger_W._Dijkstra"}, {"from": "Adam Smith", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Adam_Smith"}, {"from": "John Maynard Keynes", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/John_Maynard_Keynes"}, {"from": "Milton Friedman", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Milton_Friedman"}, {"from": "Amartya Sen", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Amartya_Sen"}, {"from": "Joseph Stiglitz", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Joseph_Stiglitz"}, {"from": "Louis Pasteur", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Louis_Pasteur"}, {"from": "Alexander Fleming", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Alexander_Fleming"}, {"from": "Jonas Salk", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Jonas_Salk"}, {"from": "Tu Youyou", "label": "100.0 \u0111i\u1ec3m", "title": "Matching Score: 100.0", "to": "http://dbpedia.org/resource/Tu_Youyou"}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {
+    "configure": {
+        "enabled": false
+    },
+    "edges": {
+        "color": {
+            "inherit": true
+        },
+        "smooth": {
+            "enabled": true,
+            "type": "dynamic"
+        }
+    },
+    "interaction": {
+        "dragNodes": true,
+        "hideEdgesOnDrag": false,
+        "hideNodesOnDrag": false
+    },
+    "physics": {
+        "enabled": true,
+        "forceAtlas2Based": {
+            "avoidOverlap": 0,
+            "centralGravity": 0.01,
+            "damping": 0.4,
+            "gravitationalConstant": -50,
+            "springConstant": 0.08,
+            "springLength": 100
+        },
+        "solver": "forceAtlas2Based",
+        "stabilization": {
+            "enabled": true,
+            "fit": true,
+            "iterations": 1000,
+            "onlyDynamicEdges": false,
+            "updateInterval": 50
+        }
+    }
+};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

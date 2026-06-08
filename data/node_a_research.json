@@ -1,0 +1,66 @@
+[
+    {
+        "researcher_id": "LOCAL-001",
+        "name": "Alan Turing",
+        "affiliation": "University of Manchester",
+        "researchArea": "Computer Science",
+        "university": "Manchester",
+        "publications": 20
+    },
+    {
+        "researcher_id": "LOCAL-002",
+        "name": "Tim Berners-Lee",
+        "affiliation": "MIT",
+        "researchArea": "Computer Science",
+        "university": "MIT",
+        "publications": 30
+    },
+    {
+        "researcher_id": "LOCAL-003",
+        "name": "Donald Knuth",
+        "affiliation": "Stanford University",
+        "researchArea": "Computer Science",
+        "university": "Stanford",
+        "publications": 45
+    },
+    {
+        "researcher_id": "LOCAL-004",
+        "name": "Ada Lovelace",
+        "affiliation": "University of London",
+        "researchArea": "Computer Science",
+        "university": "London",
+        "publications": 12
+    },
+    {
+        "researcher_id": "LOCAL-005",
+        "name": "Claude Shannon",
+        "affiliation": "Massachusetts Institute of Technology",
+        "researchArea": "Information Theory",
+        "university": "MIT",
+        "publications": 25
+    },
+    {
+        "researcher_id": "LOCAL-006",
+        "name": "Andrew Ng",
+        "affiliation": "Stanford University",
+        "researchArea": "Artificial Intelligence",
+        "university": "Stanford",
+        "publications": 35
+    },
+    {
+        "researcher_id": "LOCAL-007",
+        "name": "Edsger W. Dijkstra",
+        "affiliation": "Eindhoven University of Technology",
+        "researchArea": "Computer Science",
+        "university": "Eindhoven",
+        "publications": 40
+    },
+    {
+        "researcher_id": "LOCAL-008",
+        "name": "Nguyen Ngoc Duy",
+        "affiliation": "PTIT",
+        "researchArea": "Computer Science",
+        "university": "PTIT",
+        "publications": 3
+    }
+]

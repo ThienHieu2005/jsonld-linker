@@ -1,0 +1,37 @@
+[
+    {
+        "researcher_id": "LOCAL-101",
+        "local_name": "Louis Pasteur",
+        "dbpedia_id": "http://dbpedia.org/resource/Louis_Pasteur",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-102",
+        "local_name": "Alexander Fleming",
+        "dbpedia_id": "http://dbpedia.org/resource/Alexander_Fleming",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-103",
+        "local_name": "Jonas Salk",
+        "dbpedia_id": "http://dbpedia.org/resource/Jonas_Salk",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-104",
+        "local_name": "Tu Youyou",
+        "dbpedia_id": "http://dbpedia.org/resource/Tu_Youyou",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-105",
+        "local_name": "Dinh Thien Hieu",
+        "dbpedia_id": null,
+        "score": 55.6,
+        "status": "unlinked"
+    }
+]

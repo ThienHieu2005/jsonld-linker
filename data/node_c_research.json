@@ -1,0 +1,42 @@
+[
+    {
+        "researcher_id": "LOCAL-101",
+        "name": "Louis Pasteur",
+        "affiliation": "Pasteur Institute",
+        "researchArea": "Medicine",
+        "university": "Pasteur Institute",
+        "publications": 28
+    },
+    {
+        "researcher_id": "LOCAL-102",
+        "name": "Alexander Fleming",
+        "affiliation": "St Mary's Hospital",
+        "researchArea": "Medicine",
+        "university": "St Mary's",
+        "publications": 22
+    },
+    {
+        "researcher_id": "LOCAL-103",
+        "name": "Jonas Salk",
+        "affiliation": "University of Pittsburgh",
+        "researchArea": "Medicine",
+        "university": "Pittsburgh",
+        "publications": 18
+    },
+    {
+        "researcher_id": "LOCAL-104",
+        "name": "Tu Youyou",
+        "affiliation": "China Academy of Chinese Medical Sciences",
+        "researchArea": "Medicine",
+        "university": "China Academy",
+        "publications": 26
+    },
+    {
+        "researcher_id": "LOCAL-105",
+        "name": "Dinh Thien Hieu",
+        "affiliation": "PTIT",
+        "researchArea": "Medicine",
+        "university": "PTIT",
+        "publications": 2
+    }
+]

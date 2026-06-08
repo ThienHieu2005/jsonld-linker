@@ -1,0 +1,44 @@
+[
+    {
+        "researcher_id": "LOCAL-051",
+        "local_name": "Adam Smith",
+        "dbpedia_id": "http://dbpedia.org/resource/Adam_Smith",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-052",
+        "local_name": "John Maynard Keynes",
+        "dbpedia_id": "http://dbpedia.org/resource/John_Maynard_Keynes",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-053",
+        "local_name": "Milton Friedman",
+        "dbpedia_id": "http://dbpedia.org/resource/Milton_Friedman",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-054",
+        "local_name": "Amartya Sen",
+        "dbpedia_id": "http://dbpedia.org/resource/Amartya_Sen",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-055",
+        "local_name": "Joseph Stiglitz",
+        "dbpedia_id": "http://dbpedia.org/resource/Joseph_Stiglitz",
+        "score": 100.0,
+        "status": "linked"
+    },
+    {
+        "researcher_id": "LOCAL-056",
+        "local_name": "Tran Ngoc Tien",
+        "dbpedia_id": null,
+        "score": 61.83,
+        "status": "unlinked"
+    }
+]
